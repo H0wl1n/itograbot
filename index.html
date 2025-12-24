@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TravelNow — Путешествия</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #ffffff;
+      color: #111827;
+      line-height: 1.6;
+    }
+
+    header {
+      background: url('https://picsum.photos/1600/900?travel') center/cover no-repeat;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+    }
+
+    header .overlay {
+      background: rgba(0,0,0,0.6);
+      padding: 60px 30px;
+      border-radius: 16px;
+    }
+
+    section {
+      padding: 80px 24px;
+    }
+
+    h1 { font-size: 48px; margin-bottom: 16px; }
+    h2 { font-size: 32px; margin-bottom: 32px; text-align: center; }
+
+    .btn {
+      display: inline-block;
+      padding: 14px 28px;
+      background: #2563eb;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 30px;
+      margin-top: 20px;
+    }
+
+    .features {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .feature {
+      flex: 1 1 300px;
+      border: 1px solid #e5e7eb;
+      border-radius: 16px;
+      padding: 24px;
+    }
+
+    .steps {
+      max-width: 800px;
+      margin: auto;
+    }
+
+    .step {
+      margin-bottom: 24px;
+      padding-left: 20px;
+      border-left: 4px solid #2563eb;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .gallery div {
+      height: 180px;
+      background: #e5e7eb;
+      border-radius: 12px;
+    }
+
+    .cta {
+      background: #2563eb;
+      color: white;
+      text-align: center;
+    }
+
+    footer {
+      background: #111827;
+      color: #9ca3af;
+      text-align: center;
+      padding: 20px;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Экран 1: Обложка -->
+<header>
+  <div class="overlay">
+    <h1>TravelNow</h1>
+    <p>Путешествуй по миру легко и доступно</p>
+    <a href="#features" class="btn">Выбрать тур</a>
+  </div>
+</header>
+
+<!-- Экран 2: О сервисе -->
+<section id="features">
+  <h2>Почему TravelNow</h2>
+  <div class="features">
+    <div class="feature">
+      <h3>Лучшие направления</h3>
+      <p>Подбор туров по всему миру с проверенными партнёрами.</p>
+    </div>
+    <div class="feature">
+      <h3>Прозрачные цены</h3>
+      <p>Без скрытых комиссий и переплат.</p>
+    </div>
+    <div class="feature">
+      <h3>Поддержка 24/7</h3>
+      <p>Мы всегда на связи во время вашей поездки.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Экран 3: Как это работает -->
+<section>
+  <h2>Как мы работаем</h2>
+  <div class="steps">
+    <div class="step">Вы выбираете направление и даты</div>
+    <div class="step">Мы подбираем оптимальный тур</div>
+    <div class="step">Вы отдыхаете — мы всё организуем</div>
+  </div>
+</section>
+
+<!-- Экран 4: Галерея -->
+<section>
+  <h2>Популярные места</h2>
+  <div class="gallery">
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+  </div>
+</section>
+
+<!-- Экран 5: Призыв к действию -->
+<section class="cta">
+  <h2>Готовы к путешествию?</h2>
+  <p>Оставьте заявку и получите персональное предложение</p>
+  <a href="#" class="btn">Оставить заявку</a>
+</section>
+
+<footer>
+  © 2025 TravelNow. Учебный проект
+</footer>
+
+</body>
+</html>
